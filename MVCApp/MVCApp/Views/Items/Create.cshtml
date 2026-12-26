@@ -1,0 +1,15 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model Item
+@{
+    ViewData["Title"] = "Create";
+}
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="Name" class="control-label">Name</label>
+        <input type="text" class="form-control" id="Name" name="Name" asp-for="Name" />
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </div>
+</form>

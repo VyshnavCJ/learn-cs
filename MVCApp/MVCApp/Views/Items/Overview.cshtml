@@ -1,0 +1,15 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model MVCApp.Models.Item
+@{
+    var items = new Item { Id = 1, Name = "Sample Item" };
+}
+<p>Item name is @Model.Name</p>
+<p>Item name is @items.Name</p>
+<ul>
+    @foreach (var item in new List<Item> { new Item { Id = 1, Name = "Item 1" }, new Item { Id = 2, Name = "Item 2" } })
+    {
+        <li>@item.Name</li>
+    }
+</ul>
